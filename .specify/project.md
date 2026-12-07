@@ -54,9 +54,9 @@ espelha o contrato da API.
 
 ### Princípio 9 — Compatibilidade com o backend em produção
 
-A v1.5.0 do backend está em produção e as duas partes são publicadas em separado.
+A v1.7.0 do backend está em produção e as duas partes são publicadas em separado.
 
-**Proíbe:** depender de campo, endpoint ou evento que só existe depois da v1.5.0 do backend
+**Proíbe:** depender de campo, endpoint ou evento que só existe depois da v1.7.0 do backend
 sem comportamento de reserva para quando ele faltar, a menos que a spec declare a ordem de
 publicação. Texto ou regra de permissão no cliente nunca concede o que a API recusa.
 
@@ -94,3 +94,4 @@ comando ou skill de OpenSpec no repositório.
 |---|---|---|
 | 1.0.0 | 2026-10-05 | ratificação inicial |
 | 2.0.0 | 2026-10-06 | Princípio 7: o teste deixa de ficar ao lado do arquivo e passa a morar em `app/tests/`, espelhando o caminho (spec 008) |
+| 2.0.1 | 2026-12-07 | Princípio 9: o backend em produção passa a ser a v1.7.0 |
